@@ -9,7 +9,8 @@
     Se você for fazer fork, troque apenas a constante REPO abaixo.
 ]]
 
-local REPO = "https://raw.githubusercontent.com/joseericksantosgomes-a11y/NumbUI-Library/refs/heads/main/NumbUI-Loadstring.lua"
+-- Linha 14 (ou onde estiver a variável REPO)
+local REPO = "https://raw.githubusercontent.com/joseericksantosgomes-a11y/NumbUI-Library/main/"
 --                         ^^^^^^^^^^^^^^ ^^^^^^^
 --                         seu usuário    nome do repositório
 
